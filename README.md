@@ -5,6 +5,8 @@ validadas empíricamente contra Splunk y Elastic Security con Atomic Red Team
 antes de promoverse a producción. Sentinel queda como fase 2, sujeta a acceso
 a un tenant de Azure.
 
+![Certificado](CCCertificado.png)
+
 ## Quick start
 
 ```bash
